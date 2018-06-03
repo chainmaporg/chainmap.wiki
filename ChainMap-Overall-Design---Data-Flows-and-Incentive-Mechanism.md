@@ -6,4 +6,6 @@ The communities are the combinations of entities (such as developer and event) a
 
 # Entity and Entity Transactions
 
+In ChainMap community we have these entities
 
+![ChainMap Entities](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap-entity.jpg)
