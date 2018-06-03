@@ -9,3 +9,7 @@ The communities are the combinations of entities (such as developer and event) a
 In ChainMap community we have these entities
 
 ![ChainMap Entities](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap-entity.jpg)
+
+And transactions are recorded in ChainMap distributed ledger.
+
+![ChainMap Ledger](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap-ledger.jpg)
