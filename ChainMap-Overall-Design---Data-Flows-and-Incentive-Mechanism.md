@@ -59,3 +59,21 @@ ChainMap shall issue its own utility tokens. Principals
 
 One typical workflow can be described using the example of job posting.
 ![Job Posting Flow](https://github.com/chainmaporg/chainmap/blob/master/design/job-posting-sequence.jpg)
+
+### Site->Site: company post jobs
+The site UI shall allow the registered company (actually, one special type of developer entity) post their jobs using the format defined by the DB schema. The site shall use POST command to post the message into the Job Service.
+
+### Site->JobService: store contents
+The microservice, to be specific, the JobService shall get the request and do the service part of the work which is validate the request and store the data into the content DB.
+
+### JobService->DB: store job in DB
+Store the data into the database (MySQL) for query later by services.
+
+### JobService->SmartContract: transaction accounting
+The entity transaction (developer->post) shall be recorded in the blockchain.
+
+### SmartContract->Entity: reward token for the company
+The smart contract shall trigger the execution of the reward logic. And the smart contract can be seen publicly in the Chain infrastructure we are building up (Nebulas). And it is immutable.
+
+# Token and Wallet operation
+To enable the dAPP through browser which is essentially the wallet operation on tokens, we may need to leverage the wallet enabled plugin to send transactions. ChainMap shall try to make our own ERC20 compatible token leveraging Nebulas network ERC20 token template.
