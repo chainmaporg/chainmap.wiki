@@ -30,3 +30,17 @@ These transactions has more or less positive impact to the community. And in the
 * These transactions shall be rewarded(by tokens) if it is positive based on smart contract we defined.
 * These transactions shall contribute to the ranking of the system entities.
 * The transaction may represent some value transfer based on smart contract.
+
+#System Design Architecture
+
+There shall be a few layers for the system.
+
+dApp Browser - This layer shall act as dAPP layer and token client (wallet) and shall enable the user experience (UI) of the transactions. For example, it shall allow a company to post the job in the community. And also reward the job taker (developer) the token when the job is done. dApp Browser interact with the backend micro-services.
+
+Microservices - This layer shall act as the backend logic controller and shall enable the backend transactions and smart contract integration including record transactions in the distributed ledger. For example the job posting transaction shall be handled by smart contract and record in BlockChain. The microservices are query layer for backend objects. The service shall handle content storages and this should not be confused with BlockChain transaction storage (distributed ledger).
+
+Smart Contract - This is the core of the BlockChain. Based on the framework we shall be using (e.g. Nebulas). We shall be using the language (e.g. Java Script) and write the smart contract variables and functions and record in blockchain to be executed within the framework when the trigger happens. The consensus rules shall depends on the smart contract framework(e.g. Nebulas or Etherum) we shall be using, we shall use the consensus algorithm defined within the framework.
+
+Storage and P2P Network - BlockChain storage shall depends on the blockchain framework. These are for distributed ledger transactions.
+
+
