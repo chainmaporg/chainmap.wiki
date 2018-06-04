@@ -11,7 +11,7 @@ ChainMap.org - the Blockchain developer community, is has entities (such as deve
 
 In ChainMap community we have these entities
 
-![ChainMap Entities](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap-entity.jpg)
+![ChainMap Entities](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap-entities.jpg)
 
 And transactions are recorded in ChainMap distributed ledger.
 
