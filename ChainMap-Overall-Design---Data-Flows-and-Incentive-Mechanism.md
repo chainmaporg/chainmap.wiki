@@ -55,3 +55,7 @@ ChainMap shall issue its own utility tokens. Principals
 * Reward more on top quality contents (based on smart ranking)
 * Non-human entities also gets rewards (for example search engine)
 
+# Sequence for components
+
+One typical workflow can be described using the example of job posting.
+![Job Posting Flow](https://github.com/chainmaporg/chainmap/blob/master/design/job-posting-sequence.jpg)
