@@ -77,3 +77,18 @@ The smart contract shall trigger the execution of the reward logic. And the smar
 
 # Token and Wallet operation
 To enable the dAPP through browser which is essentially the wallet operation on tokens, we may need to leverage the wallet enabled plugin to send transactions. ChainMap shall try to make our own ERC20 compatible token leveraging Nebulas network ERC20 token template.
+
+# References
+
+* Example of Nebulas dAPP for red-packets: https://github.com/Xuxue1/red-packets
+* Example of Nebulas dAPP for job-offering: https://app.fair-contracts.com/#/pages/offers
+* Example of Smart Contract lookup: https://explorer.nebulas.io/#/tx/04222aa816c36a7895efd59256f4f2844fae253064ebc40c155266e3d6cc5220
+* Nebulas Challenge Dashboard: https://incentive.nebulas.io/dapps-board.html#1
+* Nebulas wallet extension: https://github.com/nebulasio/WebExtensionWallet/blob/master/resources/download-from-fithub.png
+* [Tutorial - send transaction over Nebulas Network](https://github.com/nebulasio/wiki/blob/master/tutorials/%5B%E4%B8%AD%E6%96%87%5D%20Nebulas%20101%20-%2002%20%E5%8F%91%E9%80%81%E4%BA%A4%E6%98%93.md)
+* Nebulas - Share song dApp: https://nebulasound.github.io/
+* Nebulas developer info - https://nebulas.io/developers.html
+* Article on smart contract comparison - https://medium.com/tooploox/nebulas-javascript-meets-smart-contracts-b3e318e3bd18
+* [Install Nebulas](https://github.com/nebulasio/wiki/blob/master/tutorials/%5BEnglish%5D%20Nebulas%20101%20-%2001%20Installation.md)
+
+ 
