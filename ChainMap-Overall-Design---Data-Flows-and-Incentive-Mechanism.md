@@ -31,6 +31,9 @@ These transactions has more or less positive impact to the community. And in the
 * These transactions shall contribute to the ranking of the system entities.
 * The transaction may represent some value transfer based on smart contract.
 
+# Smart Ranking
+The ChainMap shall define in a separated documentation for its ranking algorithm, we like to make it patterned.
+
 # System Design Architecture
 
 There shall be a few layers for the system.
@@ -43,4 +46,12 @@ There shall be a few layers for the system.
 
 **Storage and P2P Network** - BlockChain storage shall depends on the blockchain framework. These are for distributed ledger transactions.
 
+# Incentive
+ChainMap shall issue its own utility tokens. Principals
+
+* Fixed number of tokens (1billion)
+* Each time slot (10 mins) have a pool of tokens to be rewarded to the transactions
+* Encourage early adoption by offering free tokens to users (such as developers)
+* Reward more on top quality contents (based on smart ranking)
+* Non-human entities also gets rewards (for example search engine)
 
