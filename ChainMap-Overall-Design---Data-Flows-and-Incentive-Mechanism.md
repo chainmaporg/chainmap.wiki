@@ -5,7 +5,7 @@ Blockchain is making a biggest revolution since the invention of internet. It is
 *  Talent match and engagement
 
 ![Job Demand](https://github.com/chainmaporg/chainmap/blob/master/design/job-demand.jpg)
-The communities are the combinations of entities (such as developer and event) and transactions among entities. The design goal for ChainMap is to encourage as many transactions as possible to bring the community grow.
+ChainMap.org - the Blockchain developer community, is has entities (such as developer and event) and transactions among entities. The design goal for ChainMap service is to have 100% developer focus, with the guidance for their freedom. The community shall be more valuable by encouraging as many entity transactions as possible. If we treat the community as the forest, then the transactions are breaths of the trees and the circulation of nutrition, and from these there come the green forest. 
 
 # Entity and Entity Transactions
 
