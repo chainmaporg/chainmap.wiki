@@ -1,8 +1,8 @@
 # Introduction
-Blockchain is making a biggest revolution since the invention of internet. It is enabling the value network over the internet. And Blockchain is changing almost all industry. We have seen that Blockchain developer demand is high(in the millions globally) while the talents are lacking. Deveelopes need a road for success with learning, contribution and rewards. There is a huge demand for:
+Blockchain is making a biggest revolution since the invention of internet. It is enabling the value network over the internet. And Blockchain is changing almost all industry. We have seen that Blockchain developer demand is high(in the millions globally) while the talents are lacking. Deveelopers need a road for success with learning, contribution and rewards. ChainMap tried to fulfil the gap and provide unique services for:
 *  Personalised learning
-*  Industry use case solutions
-*  Match and engagement(including hiring) for right talents
+*  Industry use case solution map
+*  Talent match and engagement
 
 ![Job Demand](https://github.com/chainmaporg/chainmap/blob/master/design/job-demand.jpg)
 The communities are the combinations of entities (such as developer and event) and transactions among entities. The design goal for ChainMap is to encourage as many transactions as possible to bring the community grow.
