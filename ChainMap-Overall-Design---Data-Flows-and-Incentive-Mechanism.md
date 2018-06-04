@@ -9,7 +9,7 @@ ChainMap.org - the Blockchain developer community, is has entities (such as deve
 
 # Entity and Entity Transactions
 
-In ChainMap community we have these entities
+ChainMap entity is the most important concept in the community design and the developer is the most important entity we care. All the activities are around developer entity to be designed. We want the entity can generate positive transactions (with other entities) and see the progress (to the freedom) of the growth and see the rank higher and rewards better.
 
 ![ChainMap Entities](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap-entities.jpg)
 
