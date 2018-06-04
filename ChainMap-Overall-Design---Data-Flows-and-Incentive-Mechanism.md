@@ -39,7 +39,7 @@ There shall be a few layers for the system.
 
 **Microservices** - This layer shall act as the backend logic controller and shall enable the backend transactions and smart contract integration including record transactions in the distributed ledger. For example the job posting transaction shall be handled by smart contract and record in BlockChain. The microservices are query layer for backend objects. The service shall handle content storages and this should not be confused with BlockChain transaction storage (distributed ledger).
 
-**Smart Contract** - This is the core of the BlockChain. Based on the framework we shall be using (e.g. Nebulas). We shall be using the language (e.g. Java Script) and write the smart contract variables and functions and record in blockchain to be executed within the framework when the trigger happens. The consensus rules shall depends on the smart contract framework(e.g. Nebulas or Etherum) we shall be using, we shall use the consensus algorithm defined within the framework.
+**Smart Contract** - This is the core of the BlockChain. Based on the framework we shall be using (e.g. Nebulas). We shall be using the language (e.g. Javascript) and write the smart contract variables and functions and record in blockchain to be executed within the framework when the trigger happens. The consensus rules shall depends on the smart contract framework(e.g. Nebulas or Etherum) we shall be using, we shall use the consensus algorithm defined within the framework.
 
 **Storage and P2P Network** - BlockChain storage shall depends on the blockchain framework. These are for distributed ledger transactions.
 
