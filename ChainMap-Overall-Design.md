@@ -64,7 +64,7 @@ There shall be a few layers for the system. The chainmap.org web UI shall genera
 **Storage and P2P Network** - BlockChain storage shall depends on the blockchain framework. These are for distributed ledger transactions.
 
 # Incentive
-ChainMap shall issue its own utility tokens. Using Nebulas token wallet, users can create tokens based on NRC 20 protocol only by filling in some basic information, and users can also add all NRC 20 tokens to the wallet, check the balance and transfer to others. (Example: http://nastokenwallet.com/)
+ChainMap shall issue its own utility tokens. Using Nebulas token wallet, users can create tokens based on NRC 20 protocol only by filling in some basic information, and users can also add all NRC 20 tokens to the wallet, check the balance and transfer to others. (Example: http://nastokenwallet.com/). The [Article](http://www.nasforce.io/index.php?c=read&id=59&page=1) Explains the NRC20 token and the usage in Nebulas network.
 
 Principals
 
