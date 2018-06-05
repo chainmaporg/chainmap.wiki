@@ -6,4 +6,4 @@ Welcome to the chainmap wiki!
 4. [ChainMap Development Guideline](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Development-Guidline)
 
 ## Use Cases
-1. 
+1. [Job Posting Use Case](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Job-Posting-Use-Cases)
