@@ -8,8 +8,8 @@
    - Job Posting Management BlockChain App
    - ChainMap shall file a joint effort(with Beijing University) to take the Nebulas Challenge
    - The challenge dAPP shall be a end-to-end app focusing on the real ChainMap use case support (focus on job posting workflow)
-   - All the rewards (if win) shall go to Beijing university
-   - Shall arrange news/article for the joint team if winning the competition
+   - The reward token from the challenge event shall all (100%) go to Beijing university
+   - Arrange news/article for the joint team if winning the competition
 
 ## 4. How to make it useful
    - End to end token issue and management
