@@ -23,17 +23,30 @@ So in the example above all the transactions happened which are positive for the
 
 ![ChainMap Ledger](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap-ledger.jpg)
 
-## Example of transactions are:
+## Example of transactions
 * Developer open the training materials to learn how to do dAPP build.
 * Developer post a link for certain blockchain use case solution.
 * Company Post a job
 * etc.
 
-Each transactions shall be recorded in the ChainMap distributed ledger(Blockchain) leveraging smart contract:
+## Type of transactions
+Reward Types
+* Community sponsored transactions such as an event was like by the developer
+* Individual sponsored transactions such as an developer takes one class and pay token to the teacher
+
+Community sponsored token pool
+* Every x mins(e.g. 10 mins) community shall certain amount of tokens
+* The token shall reward to all the contributors during this time window
+* We can use the similar way of BitCoin token reduction mechanism
+
+Individual sponsor tokens
+* Individual pay the other party when the individual get direct benefit from that party
+* The pay is defined in the smart contract based on categories of the trabsactions (e.g. take a course etc.)
+
+Each transactions shall be recorded in the ChainMap distributed ledger(Blockchain) leveraging smart contract
 * Transactions are timestamped and immutable.
-* The value comes from community token pool.
 * These transactions shall contribute to the ranking of the system entities.
-* The transaction may represent some value transfer based on smart contract.
+
 
 # Smart Ranking
 The ChainMap shall define in a separated documentation for its ranking algorithm, we like to make it patterned.
