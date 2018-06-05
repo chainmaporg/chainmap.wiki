@@ -1,10 +1,10 @@
 ## 1. Partnership
-   - ChainMap and Beijing University are partnering together for BlockChain education and solution map research.
+   - ChainMap and Beijing University are partnering together for BlockChain education and blockchain solution  research.
 
 ## 2. First joint project
-   - ChainMap and Beijing University shall start the first joint project to see how well we can cooperate together.
+   - ChainMap and Beijing University shall start the first joint project to see how well the teams can cooperate together.
 
-## 3. First Project Scope
+## 3. Scope of the first project
    - Job Posting Management BlockChain App
    - ChainMap shall file a joint effort(with Beijing University) to take the Nebulas Challenge
    - The challenge dAPP shall be a end-to-end app focusing on the real ChainMap use case support (focus on job posting workflow)
