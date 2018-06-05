@@ -19,7 +19,7 @@ And transactions are recorded in ChainMap distributed ledger. Each transaction s
 3. Developer entity(C) starts to see the Job Posting(B), for each view, B gets x2 CMAP token
 4. Developer entity(C) takes the job, B get x3 CMAP tokens and C gets x4 CMAP tokens
 
-So in the example above all the transactions happened which are positive for the community, the entity gets some incentive tokens x1/x2/x3/x4. Some contributes bigger, for example x4 shall get better token incentive than x2.
+So in the example above all the transactions happened which are positive for the community, the entity gets some incentive tokens x1/x2/x3/x4. Some contributes bigger, for example x4 shall be bigger than x2.
 
 ![ChainMap Ledger](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap-ledger.jpg)
 
