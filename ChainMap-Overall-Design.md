@@ -43,7 +43,7 @@ Individual sponsor tokens
 * Individual pay the other party when the individual get direct benefit from that party
 * The pay is defined in the smart contract based on categories of the trabsactions (e.g. take a course etc.)
 
-Each transactions shall be recorded in the ChainMap distributed ledger(Blockchain) leveraging smart contract
+Usage of the transactions
 * Transactions are timestamped and immutable.
 * These transactions shall contribute to the ranking of the system entities.
 
