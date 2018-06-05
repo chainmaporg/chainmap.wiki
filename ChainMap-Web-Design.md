@@ -1,4 +1,7 @@
-ChainMap web design is a web application based on Node.js
+# Github loc
+https://github.com/chainmaporg/chainmap
+
+# ChainMap web design is a web application based on Node.js
 
 * app.js
 * bin/www (the entry point)
@@ -12,7 +15,7 @@ ChainMap web design is a web application based on Node.js
 * views (ejs files which support the HTML view and integrate with the data generated within .js files - routes files)
 
 
-So for do a web development for a new page
+# So for do a web development for a new page
 
 * Change views by add the page (.ejs) and have the logic defined in the .js
 * Define the GET/POST routing logic in the route/index.js or relevant
