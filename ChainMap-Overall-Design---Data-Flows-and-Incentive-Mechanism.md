@@ -24,19 +24,14 @@ So in the example above all the transactions happened which are positive for the
 ![ChainMap Ledger](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap-ledger.jpg)
 
 ## Example of transactions are:
-* Developer open the training materials to learn dAPP build.
+* Developer open the training materials to learn how to do dAPP build.
 * Developer post a link for certain blockchain use case solution.
 * Company Post a job
-* Developer take the job
-* Developer attend one event.
-* Developer answer some questions in the community
-* Developer review and rank some code
-* Developer join one challenge event
-* The company like the job be done by the developer
+* etc.
 
-These transactions has more or less positive impact to the community. And in the meantime show the value of certain entities (e.g. a job posting or a article). And each transactions shall be recorded in the distributed ledger(blockchain) with these characters:
-* These transactions are timestamped and not be able to changed.
-* These transactions shall be rewarded(by tokens) if it is positive based on smart contract we defined.
+Each transactions shall be recorded in the ChainMap distributed ledger(Blockchain) leveraging smart contract:
+* Transactions are timestamped and immutable.
+* The value comes from community token pool.
 * These transactions shall contribute to the ranking of the system entities.
 * The transaction may represent some value transfer based on smart contract.
 
