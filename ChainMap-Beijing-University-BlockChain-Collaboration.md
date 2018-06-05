@@ -5,7 +5,7 @@
    - ChainMap and Beijing University shall start the first joint project to see how well the teams can cooperate together.
 
 ## 3. Scope of the first project
-   - Job Posting Management BlockChain App
+   - Job Posting Management BlockChain App (Job Posting, Job Board View, Take Job, Review Job, Finish Job)
    - ChainMap shall file a joint effort(with Beijing University) to take the Nebulas Challenge
    - The challenge dAPP shall be a end-to-end app focusing on the real ChainMap use case support (focus on job posting workflow)
    - The reward token from the challenge event shall all (100%) go to Beijing university
