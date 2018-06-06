@@ -1,2 +1,37 @@
-TBD - shortly
-This is the page for list all basic use cases for Job posting related transactions.
+# Entities
+* Developer
+* Employer
+* Reviewer
+* Job Posting
+
+# Employer/Reviewer Job Posting Journey 
+Steps:
+1. Employer Signs up for ChainMap User Account
+2. Employer Visits Job Board and Selects “Post Job”
+3. Employer fills in necessary information (Community Pool Reward Employer)
+* Name of Company
+* Location
+* Pay (Optional)
+* Company info
+* Job Description
+* Qualifications
+* Length (Full-Time, Part-Time, Contract)
+* Preferred Contact (Email, Phone Number, Company Site)
+* Employer chooses if he would like a reviewer
+4. Employer Submits to “Job Board”
+5. Post is then included in the ‘Job Board” List
+6. Employer accepts applicants (Community rewards employer) and the job gets started (Community rewards developer)
+7. In the case of reviewer needed, the reviewer reviews the work (Community rewards reviewer)
+8. Employer accept or deny the job (Community rewards the employer on the acceptance of the job) 
+8. Employer is able to “Unpost” Job once position has been filled
+
+# Developer Job Board Journey
+Steps:
+1. Developers signs up for a ChainMap Account
+2. Developer Visits “Job Board” and is able to explore available opportunities
+3. Developer visits individual posts and explores informations on said Opportunity
+4. Developer is able to save job for future reference and profile personalisation. (The Community reward the Job Posting entity for being liked)
+5. Developer is able to contact company
+6. Developer is able to start job or apply (Community rewards developer)
+7. Developer submits final work
+8. Developer's job passed the employer (Community rewards developer)
