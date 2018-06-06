@@ -114,7 +114,7 @@ To enable the dAPP through browser which is essentially the wallet operation on 
 * [Example of Nebulas dAPP for red-packets](https://github.com/Xuxue1/red-packets)
 * [Example of Nebulas dAPP for job-offering](https://app.fair-contracts.com/#/pages/offers)
 * [Example of Smart Contract lookup](https://explorer.nebulas.io/#/tx/04222aa816c36a7895efd59256f4f2844fae253064ebc40c155266e3d6cc5220)
-*
+* [Example of netpay dAPP - super-dictionary](https://github.com/15010159959/super-dictionary)
 
 
 
