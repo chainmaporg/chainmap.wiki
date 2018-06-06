@@ -4,6 +4,9 @@
 * Reviewer
 * Job Posting
 
+# Record and Reward system
+All major entity transactions are recorded and acts as "receipts" of the behaviour and immutable. 
+All the positive effect (of the entities) to the community shall be rewarded as tokens. The community has a pool of tokens for each time slot.
 
 # Employer/Reviewer Job Posting Journey 
 Steps:
