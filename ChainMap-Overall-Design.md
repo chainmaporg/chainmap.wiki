@@ -104,6 +104,7 @@ To enable the dAPP through browser which is essentially the wallet operation on 
 * [Article on smart contract comparison](https://medium.com/tooploox/nebulas-javascript-meets-smart-contracts-b3e318e3bd18)
 
 **Nebulas training**
+* [Nebulas Learn](http://nebulearn.com/)
 * [Tutorial - send transaction over Nebulas Network](https://github.com/nebulasio/wiki/blob/master/tutorials/%5B%E4%B8%AD%E6%96%87%5D%20Nebulas%20101%20-%2002%20%E5%8F%91%E9%80%81%E4%BA%A4%E6%98%93.md)
 * [Nebulas wallet extension](https://github.com/nebulasio/WebExtensionWallet/blob/master/resources/download-from-fithub.png)
 * [Nebulas developer info](https://nebulas.io/developers.html)
