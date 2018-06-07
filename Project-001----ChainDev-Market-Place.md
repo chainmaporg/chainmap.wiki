@@ -15,7 +15,7 @@
 CM: ChainMap
 BU: Beijing University
 
-# Three windows (US time)
+## Three windows (US time)
 
 ## 1. Agreement and preparation (6/6-6/9)
    * Agree on the project scope and high-level design (CM/BU)
