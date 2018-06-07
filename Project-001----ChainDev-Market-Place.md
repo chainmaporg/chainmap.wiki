@@ -19,7 +19,7 @@ BU: Beijing University
 
 ## 1. Agreement and preparation (6/6-6/9)
    * Agree on the project scope and high-level design (CM/BU)
-   * Detailed design (BU)
+   * Detailed design with functions and API interfaces(BU)
    * Register for the competition and prepare the new Branch (CM)
     
 ## 2. Development (6/9- 6/23)
