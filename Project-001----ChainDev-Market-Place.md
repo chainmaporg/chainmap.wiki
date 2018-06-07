@@ -17,12 +17,12 @@ BU: Beijing University
 
 ## Three windows (US time)
 
-## 1. Agreement and preparation (6/6-6/9)
+## 1. Agreement and preparation (6/6-6/12)
    * Agree on the project scope and high-level design (CM/BU)
    * Detailed design with functions and API interfaces (BU)
    * Register for the competition and prepare the new Branch (CM)
     
-## 2. Development (6/9- 6/23)
+## 2. Development (6/13- 6/23)
    * Smart Contract development (BU)
    * UI (CM)
    * Integration (CM/BU)
