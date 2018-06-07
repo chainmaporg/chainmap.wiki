@@ -1,6 +1,6 @@
 # Goal
 1. Make a dAPP based on Nebulas challenge for Blockchain development market place
-2. Requirement can be seen: [Job Posting Use Cases](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Job-Posting-Use-Cases)
+2. Requirement can be seen: [Job Posting Use Cases](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Job-Posting-Use-Cases) with [overall design](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Design-Collection)
 3. Try to know each other and make friends for long term partership
 
 # Solution
