@@ -1,9 +1,9 @@
-**Goal**
+# Goal
 1. Make a dAPP based on Nebulas challenge for Blockchain development market place
 2. Requirement can be seen: [Job Posting Use Cases](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Job-Posting-Use-Cases)
 3. Try to know each other and make friends for long term partership
 
-**Solution**
+# Solution
 1. A web app allow Developers and reviewers and companies participate into the workflow.
 2. A Nebulas Smart Contract dAPP and participates into the challenge
 3. Top Developers for certain type of work can be ranked and listed 
@@ -11,7 +11,7 @@
 5. Top Developers for certain type of work can be ranked and listed 
 6. Allow utility token incentive for any positive effect
 
-**Team and Schedule**
+# Team and Schedule
 CM: ChainMap
 BU: Beijing University
 
