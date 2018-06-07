@@ -1,5 +1,5 @@
 # Goal
-1. Make an independent dAPP based on Nebulas framework(challenge event) for Blockchain development market place within the framework of ChainMap general design principal
+1. Make an independent dAPP based on Nebulas framework(challenge event) doing Blockchain development market place within the framework of ChainMap general design principal
 2. Requirement can be seen: [Job Posting Use Cases](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Job-Posting-Use-Cases) with [overall design](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Design-Collection)
 3. Try to know each other and make friends for long term partership
 
