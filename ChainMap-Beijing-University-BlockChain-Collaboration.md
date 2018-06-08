@@ -13,7 +13,7 @@
 
 ## 4. How to make it useful
    - End to end token issue and management
-   - End to end workflow for developers/reviewer/companies to engage
+   - End to end workflow for developers/companies to engage
    - Support a developer/group relationship so the developers under one company (group) can be managed.
    - a rough Ranking can be done (we can simulate the jobs as simple and fun math problems) to allow participation like playing a game
 
