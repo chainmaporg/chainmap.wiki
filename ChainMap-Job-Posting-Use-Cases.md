@@ -1,7 +1,6 @@
 # Entities
 * Developer
 * Employer
-* Reviewer
 * Job Posting
 
 # BlockChain Record and Token reward for transactions
