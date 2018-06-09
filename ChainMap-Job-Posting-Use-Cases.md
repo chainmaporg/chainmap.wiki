@@ -2,7 +2,11 @@
 * Developer
 * Employer
 * Job Posting
-[testCasesSQL](https://github.com/chainmaporg/chainmap/blob/master/design/testCasesSQL.sql)
+
+DB schema:
+
+[jobPostingSQL](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap.sql)
+[testPostingSQL](https://github.com/chainmaporg/chainmap/blob/master/design/testCasesSQL.sql)
 
 # BlockChain Record and Token reward for transactions
 All major entity transactions are recorded and acts as "receipts" of the behaviour (proof for any dispute)  and immutable. 
