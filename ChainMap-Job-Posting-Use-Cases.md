@@ -10,6 +10,7 @@ DB schema:
 
 UI flow:
 * [jobPostUI](https://github.com/chainmaporg/chainmap/blob/master/design/jobPostUI.pdf)
+
 Note:
 1. These DB schema are for backend storage consideration for covering key transactions if using MySQL.
 2. BlockChain API design can reference from it, but the blockchain storage is expected to be lean and only store the key transactions (for ranking, certification, reward purpose).
