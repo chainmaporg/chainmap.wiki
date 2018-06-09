@@ -7,7 +7,7 @@
 All major entity transactions are recorded and acts as "receipts" of the behaviour (proof for any dispute)  and immutable. 
 All the positive effect (of the entities) to the community shall be rewarded as tokens. The community has a pool of tokens for each time slot.
 
-# Employer/Reviewer Job Posting Journey 
+# Employer Job Posting Journey 
 Steps:
 1. Employer Signs up for ChainMap User Account
 2. Employer Visits Job Board and Selects “Post Job”
@@ -24,8 +24,7 @@ Steps:
 4. Employer Submits to “Job Board”
 5. Post is then included in the ‘Job Board” List
 6. Employer accepts applicants (Community rewards employer) and the job gets started (Community rewards developer)
-7. In the case of reviewer needed, the reviewer reviews the work (Community rewards reviewer)
-8. Employer accept or deny the job (Community rewards the employer on the acceptance of the job) 
+7. Employer accept or deny the job (Community rewards the employer on the acceptance of the job) 
 8. Employer is able to “Unpost” Job once position has been filled
 
 # Developer Job Board Journey
