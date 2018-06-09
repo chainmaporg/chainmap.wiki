@@ -8,6 +8,11 @@ DB schema:
 * [jobPostingSQL](https://github.com/chainmaporg/chainmap/blob/master/design/chainmap.sql)
 * [testPostingSQL](https://github.com/chainmaporg/chainmap/blob/master/design/testCasesSQL.sql)
 
+Note:
+1. These DB schema are for backend storage consideration for covering key transactions if using MySQL.
+2. BlockChain API design can reference from it, but the blockchain storage is expected to be lean and only store the key transactions (for ranking, certification, reward purpose).
+3. The schema has the use case of reviewer(long term goal) included, but for challenge event, we do not need to consider the use case.
+
 # BlockChain Record and Token reward for transactions
 All major entity transactions are recorded and acts as "receipts" of the behaviour (proof for any dispute)  and immutable. 
 All the positive effect (of the entities) to the community shall be rewarded as tokens. The community has a pool of tokens for each time slot.
