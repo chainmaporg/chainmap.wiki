@@ -17,17 +17,21 @@ BU: Beijing University
 
 ## Three windows (US time)
 
-## 1. Agreement and preparation (6/6-6/12)
-   * Agree on the project scope and high-level design (CM/BU)
+## 1. Agreement and preparation (6/6-6/13)
+   * Agree on the project scope and high-level design (CM/BU) -- DONE
    * Detailed design with functions and API interfaces (BU)
-   * Register for the competition and prepare the new Branch (CM)
+     * UI detailed design
+     * Backend detailed design
+     * Smart contract detailed design
+
     
-## 2. Development (6/13- 6/23)
+## 2. Development (6/14- 6/24)
    * Smart Contract development (BU)
    * UI (CM)
    * Integration (CM/BU)
+   * Register for the competition and prepare the new Branch (CM)
 
-## 3. Finalisation (6/23-6/30)
+## 3. Finalisation (6/24-6/30)
    * Article/News to tell solutions and partnership (CM/BU)
    * Merging the code into ChainMap main branch (CM)
    
