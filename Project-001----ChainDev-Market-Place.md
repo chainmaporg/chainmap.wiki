@@ -15,6 +15,8 @@
 CM: ChainMap
 BU: Beijing University
 
+### CMP Team
+
 * George Zhao - Integration
 * Li Anran    - Coding, Smart Contract Lead
 * Li Yue      - Coding, Smart Contract
