@@ -21,7 +21,7 @@ BU: Beijing University
 * Li Anran    - Coding, Smart Contract Lead
 * Li Yue      - Coding, Smart Contract
 * Xingfei     - Coding, All
-* dhrubo (the.dhrubo) - Coding, Web UI + Database
+* dhrubo (the.dhrubo) - Coding, Web UI + Database  [Dhrubo LinkedIn](https://www.linkedin.com/in/thedhrubo/)
 * Alexey (lowhash)    - Coding, Backend integration with Smart Contract
 * Alicia      - Test/PM
 * Carlos      - Contents and Use case and test, social media.
