@@ -17,7 +17,7 @@ BU: Beijing University
 
 ### CMP Team
 
-* George Zhao - Project Lead, Integration
+* George Zhao - Project Lead, Integration [George LinkedIn](https://www.linkedin.com/in/george-zhao-9568865/)
 * Li Anran    - Coding, Smart Contract Lead
 * Li Yue      - Coding, Smart Contract
 * Xingfei     - Coding, All
