@@ -23,6 +23,9 @@ BU: Beijing University
 * Alexey (lowhash)    - Coding, Backend integration with Smart Contract
 * Alicia      - Test/PM
 * Carlos      - Contents and Use case and test
+
+Intern
+
 * Intern      - Contents and testing
 * TBD (intern)
 
