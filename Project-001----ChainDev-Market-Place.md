@@ -24,8 +24,8 @@ BU: Beijing University
 * dhrubo (the.dhrubo) - Coding, Web UI + Database
 * Alexey (lowhash)    - Coding, Backend integration with Smart Contract
 * Alicia      - Test/PM
-* Carlos      - Contents and Use case and test
-* Intern      - Contents and testing
+* Carlos      - Contents and Use case and test, social media.
+* Intern      - Contents and testing and social
 * TBD (intern)
 
 
