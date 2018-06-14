@@ -15,6 +15,18 @@
 CM: ChainMap
 BU: Beijing University
 
+* George Zhao - Integration
+* Steven Fan  - Business Case
+* Li Anran    - Smart Contract Lead
+* Li Yue      - Smart COntract
+* Carlos      - Contents and Use case and test
+* Xingfei     - Coding
+* Alicia      - Test
+* dhrubo (the.dhrubo) - Coding
+* Alexey (lowhash)    - Coding
+* Intern      - Contents and testing
+
+
 ## Three windows (US time)
 
 ## 1. Agreement and preparation (6/6-6/13)
