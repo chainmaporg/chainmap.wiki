@@ -24,6 +24,7 @@ BU: Beijing University
 * Alicia      - Test/PM
 * Carlos      - Contents and Use case and test
 * Intern      - Contents and testing
+* TBD (intern)
 
 
 ## Three windows (US time)
