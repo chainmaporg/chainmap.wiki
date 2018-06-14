@@ -16,7 +16,6 @@ CM: ChainMap
 BU: Beijing University
 
 * George Zhao - Integration
-* Steven Fan  - Business Case
 * Li Anran    - Coding, Smart Contract Lead
 * Li Yue      - Coding, Smart Contract
 * Xingfei     - Coding, All
