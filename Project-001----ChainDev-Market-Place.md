@@ -17,13 +17,13 @@ BU: Beijing University
 
 * George Zhao - Integration
 * Steven Fan  - Business Case
-* Li Anran    - Smart Contract Lead
-* Li Yue      - Smart COntract
+* Li Anran    - Coding, Smart Contract Lead
+* Li Yue      - Coding, Smart Contract
+* Xingfei     - Coding, All
+* dhrubo (the.dhrubo) - Coding, Web UI + Database
+* Alexey (lowhash)    - Coding, Backend integration with Smart Contract
+* Alicia      - Test/PM
 * Carlos      - Contents and Use case and test
-* Xingfei     - Coding
-* Alicia      - Test
-* dhrubo (the.dhrubo) - Coding
-* Alexey (lowhash)    - Coding
 * Intern      - Contents and testing
 
 
