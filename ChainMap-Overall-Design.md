@@ -110,6 +110,7 @@ To enable the dAPP through browser which is essentially the wallet operation on 
 * [Nebulas developer info](https://nebulas.io/developers.html)
 * [Install Nebulas](https://github.com/nebulasio/wiki/blob/master/tutorials/%5BEnglish%5D%20Nebulas%20101%20-%2001%20Installation.md)
 * [Netbulas Integration](https://github.com/nebulasio/wiki/blob/master/tutorials/%5BEnglish%5D%20Nebulas%20101%20-%2005%20Interacting%20with%20Nebulas%20by%20RPC%20API.md)
+( [Nebulas JavaScript Integration](http://nebulearn.com/official-docs/neb-js/)
 
 **Examples**
 * [Nebulas - Share song dAPP](https://nebulasound.github.io/)
