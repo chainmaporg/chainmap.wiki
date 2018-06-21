@@ -5,7 +5,7 @@ Welcome to the ChainMap wiki!
 [Design Collection](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Design-Collection)
 
 # Partnership
-[ChainMap-Beijing University](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Beijing-University-BlockChain-Collaboration)
+[ChainMap-Peking University](https://github.com/chainmaporg/chainmap/wiki/ChainMap-Beijing-University-BlockChain-Collaboration)
 
 # Project
 [001-ChainDev Market Place](https://github.com/chainmaporg/chainmap/wiki/Project-001----ChainDev-Market-Place)
