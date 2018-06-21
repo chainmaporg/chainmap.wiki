@@ -1,5 +1,5 @@
 ## 1. Partnership
-   - ChainMap and Beijing University are partnering together for BlockChain education and blockchain solution  research.
+   - ChainMap and Peking University are partnering together for BlockChain education and blockchain solution  research.
 
 ## 2. First joint project
    - ChainMap and Beijing University shall start the first joint project to see how well the teams can cooperate together.
