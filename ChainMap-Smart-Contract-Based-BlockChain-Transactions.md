@@ -29,7 +29,9 @@
 
 # Way to invoke Smart Contract
 1. https://medium.com/nebulasio/how-to-build-a-dapp-on-nebulas-part-1-da4eaf9399bc
-2. 
+2. http://nebulearn.com/official-docs/smart-contracts/
+3. NebPay call: https://github.com/nebulasio/nebPay/blob/master/doc/NebPay_Introduction.md#call
+
 
 
 * What is the limitation
