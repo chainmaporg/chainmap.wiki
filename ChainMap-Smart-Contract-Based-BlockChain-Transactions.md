@@ -2,20 +2,22 @@
 
 # Token allocation
 * What type of token - NRC20
-* Where does the token come from - Self issued, fixed
+* Where does the token come from - Self issued (from community pool) fixed number (2B).
 * How to earn token - Post/Answer/Vote
   * var Diamond = new BigNumber(200);
   * var Gold = new BigNumber(100);
   * var Silver = new BigNumber(50);
   * var Brozen = new  BigNumber(25);
 
+  Each level of question shall earn different level of tokens. All posters, Answers and Voters may get tokens.
+
 * How to buy token - TODO (exchange)
 * How to sell token - TODO (exchange)
-* How to use the token - Buy training materials
+* How to use the token - Buy training materials, reward helpers, get event discounts etc.
 
 # ChainMap Wallet (CMAP)
-* ChainMap Community Pool Wallet - Pre set wallet
-* User Account Wallet - Dynamically created
+* ChainMap Community Pool Wallet - Pre set wallet (fixed admin address)
+* User Account Wallet - Dynamically created (from ChainMap web)
 
 # Smart Contract Execution
 * Way to call - NebPay
