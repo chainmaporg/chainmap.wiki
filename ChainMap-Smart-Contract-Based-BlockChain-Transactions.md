@@ -27,6 +27,9 @@ Smart Contract gives storage(distributed ledger) and functions for support custo
 # Smart Contract Execution
 
 Smart Contract enabled transactions include 4 functions. Only the reward-all transaction triggers the payment. Others shall be called through API and store in BlockChain data structure (of Smart Contract).
+
+In ChainMap the main business logic is in the JavaScript file which can be executed by node.js.
+
 * Way to call - NebPay
 * Cost to call - TODO (gas price)
 * How to validate - (use web wallet)
