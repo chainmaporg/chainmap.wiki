@@ -4,7 +4,7 @@
 * What type of token - NRC20
 * Where does the token come from - Self issued (from community pool) fixed number (2B).
 * How to earn token - Post/Answer/Vote
-  * var Diamond = new BigNumber(200);
+  * var Diamond = new BigNumber(200); - 200 tokens.
   * var Gold = new BigNumber(100);
   * var Silver = new BigNumber(50);
   * var Brozen = new  BigNumber(25);
