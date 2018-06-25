@@ -5,7 +5,8 @@ Smart Contract gives storage(distributed ledger) and functions for support custo
 
 # Token allocation
 * What type of token - NRC20, supported in Nebulas Smart Contract Network.
-* The community shall take 1B-50% of the tokens (for all developers) Other portions are for investors and teams.
+* Total 2billion utility CMAP tokens
+* The community shall take 50% of the total tokens (for all developers) Other portions are for investors and teams.
 * Where does the token come from - Self issued (from community pool) fixed number (2B).
 * How to earn token - Post/Answer/Vote
   * var Diamond = new BigNumber(200); (200 tokens)
