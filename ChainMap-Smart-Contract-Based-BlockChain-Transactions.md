@@ -28,26 +28,10 @@
 * What is the limitation - TOKNOW
 
 # Way to invoke Smart Contract
-==NebPay==
-> 
-`
-register: function() {
-        if (this.registerAddress != "") {
-          var to = "n1xVREuGzJUbUosWv43xcpSeBXcVdPkePC6"
-          var value = 0
-          var callFunction = "register"
-          var callArgs = JSON.stringify([this.registerAddress])
-          var options = {
+1. https://medium.com/nebulasio/how-to-build-a-dapp-on-nebulas-part-1-da4eaf9399bc
+2. 
 
-          }
-          var serial = this.nebPay.call(to, value, callFunction, callArgs, options)
-        } else {
-          alert("Input a valid token address!")
-        }
 
-      }
-`
-> 
 * What is the limitation
 
 # Chainmap Logic
