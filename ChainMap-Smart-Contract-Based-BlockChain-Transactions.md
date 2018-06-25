@@ -25,6 +25,8 @@ Smart Contract gives storage(distributed ledger) and functions for support custo
 * User Account Wallet - Dynamically created (from ChainMap web)
 
 # Smart Contract Execution
+
+Smart Contract enabled transactions include 4 functions. Only the reward-all transaction triggers the payment. Others shall be called through API and store in BlockChain data structure (of Smart Contract).
 * Way to call - NebPay
 * Cost to call - TODO (gas price)
 * How to validate - (use web wallet)
