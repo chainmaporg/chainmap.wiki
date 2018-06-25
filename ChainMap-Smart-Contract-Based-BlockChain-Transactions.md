@@ -35,7 +35,10 @@
 * Post Challenge
 * Post Answer
 * Post Vote
-* Close the deal (reward all)
+* Close the deal - Poster accepts the answer(rewards all)
+Contracts defined here: https://github.com/lianran/ChainMap_SmartContract
+
+
 
 
 
