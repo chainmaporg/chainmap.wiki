@@ -30,6 +30,21 @@
 # Way to invoke Smart Contract
 * curl
 * NebPay
+`register: function() {
+        if (this.registerAddress != "") {
+          var to = "n1xVREuGzJUbUosWv43xcpSeBXcVdPkePC6"
+          var value = 0
+          var callFunction = "register"
+          var callArgs = JSON.stringify([this.registerAddress])
+          var options = {
+
+          }
+          var serial = this.nebPay.call(to, value, callFunction, callArgs, options)
+        } else {
+          alert("Input a valid token address!")
+        }
+
+      }`
 * What is the limitation
 
 # Chainmap Logic
