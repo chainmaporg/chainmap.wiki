@@ -24,8 +24,8 @@
 * Way to call - NebPay
 * Cost to call - TODO (gas price)
 * How to validate - (use web wallet)
-* How to upgrade - TOKNOW (upgrade)
-* What is the limitation - TOKNOW
+
+
 
 # Way to invoke Smart Contract
 1. https://medium.com/nebulasio/how-to-build-a-dapp-on-nebulas-part-1-da4eaf9399bc
