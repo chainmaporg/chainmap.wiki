@@ -2,6 +2,7 @@
 
 # Token allocation
 * What type of token - NRC20
+* The community shall take 1B-50% of the tokens (for all developers) Other portions are for investors and teams.
 * Where does the token come from - Self issued (from community pool) fixed number (2B).
 * How to earn token - Post/Answer/Vote
   * var Diamond = new BigNumber(200); - 200 tokens.
