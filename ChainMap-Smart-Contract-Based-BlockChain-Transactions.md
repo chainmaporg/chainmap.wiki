@@ -1,28 +1,28 @@
 [Smart Contract Design](https://github.com/lianran/ChainMap_SmartContract)
 
 # Token allocation
-* What type of token
-* Where does the token come from
-* How to earn token
-  * var Diamond = new BigNumber(20);
-  * var Gold = new BigNumber(10);
-  * var Silver = new BigNumber(3);
-  * var Brozen = new  BigNumber(1);
-  * var blockLimit = new BigNumber(10);
-* How to buy token
-* How to sell token
-* How to use the token
+* What type of token - NRC20
+* Where does the token come from - Self issued, fixed
+* How to earn token - Post/Answer/Vote
+  * var Diamond = new BigNumber(200);
+  * var Gold = new BigNumber(100);
+  * var Silver = new BigNumber(50);
+  * var Brozen = new  BigNumber(25);
+
+* How to buy token - TODO (exchange)
+* How to sell token - TODO (exchange)
+* How to use the token - Buy training materials
 
 # ChainMap Wallet (CMAP)
-* ChainMap Pool Wallet
-* User Account Wallet
+* ChainMap Community Pool Wallet - Pre set wallet
+* User Account Wallet - Dynamically created
 
 # Smart Contract Execution
-* Way to call
-* Cost to call
-* How to validate
-* How to upgrade
-* What is the limitation
+* Way to call - NebPay
+* Cost to call - TODO (gas price)
+* How to validate - (use web wallet)
+* How to upgrade - TOKNOW (upgrade)
+* What is the limitation - TOKNOW
 
 # Way to invoke Smart Contract
 * curl
