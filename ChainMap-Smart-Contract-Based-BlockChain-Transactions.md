@@ -4,11 +4,11 @@
 Smart Contract gives storage(distributed ledger) and functions for support customer's immutable record needs. Also we got a chance to rank our system.
 
 # Token allocation
-* What type of token - NRC20
+* What type of token - NRC20, supported in Nebulas Smart Contract Network.
 * The community shall take 1B-50% of the tokens (for all developers) Other portions are for investors and teams.
 * Where does the token come from - Self issued (from community pool) fixed number (2B).
 * How to earn token - Post/Answer/Vote
-  * var Diamond = new BigNumber(200); - 200 tokens.
+  * var Diamond = new BigNumber(200); (200 tokens)
   * var Gold = new BigNumber(100);
   * var Silver = new BigNumber(50);
   * var Brozen = new  BigNumber(25);
