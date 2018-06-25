@@ -9,7 +9,7 @@
   * var Silver = new BigNumber(50);
   * var Brozen = new  BigNumber(25);
 
-  Each level of question shall earn different level of tokens. All posters, Answers and Voters may get tokens.
+  Each level of question shall earn different level of tokens. All posters, Answers(based on ranking) and Voters may get tokens.
 
 * How to buy token - TODO (exchange)
 * How to sell token - TODO (exchange)
