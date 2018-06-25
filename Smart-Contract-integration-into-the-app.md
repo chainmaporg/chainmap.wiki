@@ -43,7 +43,7 @@ var answer = 'Answer';
 
 var txSerialNumber = nebPay.call(
     'n1SQe5d1NKHYFMKtJ5sNHPsSPVavGzW71Wy',
-    0, // Needs to be reviewed
+    0, // Not sure about the value, but probably should be 0 for smart contracts
     'AnswerChallenge',
     JSON.stringify([challengeId, answerId, answer]),
     { listener: txCallback(scope) }
