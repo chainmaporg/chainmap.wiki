@@ -28,8 +28,7 @@
 * What is the limitation - TOKNOW
 
 # Way to invoke Smart Contract
-* curl
-* NebPay
+==NebPay==
 > 
 register: function() {
         if (this.registerAddress != "") {
