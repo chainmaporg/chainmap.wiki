@@ -1,5 +1,8 @@
 [Smart Contract Design](https://github.com/lianran/ChainMap_SmartContract)
 
+# Rules of ChainMap Smart Contracts
+Smart Contract gives storage(distributed ledger) and functions for support customer's immutable record needs. Also we got a chance to rank our system.
+
 # Token allocation
 * What type of token - NRC20
 * The community shall take 1B-50% of the tokens (for all developers) Other portions are for investors and teams.
