@@ -18,6 +18,7 @@ Smart Contract gives storage(distributed ledger) and functions for support custo
 * How to buy token - TODO (exchange)
 * How to sell token - TODO (exchange)
 * How to use the token - Buy training materials, reward helpers, get event discounts etc.
+![Chain Map Token Community](/Users/gzhao/Desktop/chainmap_tokes.png)
 
 # ChainMap Wallet (CMAP)
 * ChainMap Community Pool Wallet - Pre set wallet (fixed admin address)
