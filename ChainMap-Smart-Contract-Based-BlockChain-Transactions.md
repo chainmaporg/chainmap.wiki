@@ -30,7 +30,7 @@
 # Way to invoke Smart Contract
 * curl
 * NebPay
-===
+> 
 register: function() {
         if (this.registerAddress != "") {
           var to = "n1xVREuGzJUbUosWv43xcpSeBXcVdPkePC6"
@@ -46,7 +46,7 @@ register: function() {
         }
 
       }
-====
+> 
 * What is the limitation
 
 # Chainmap Logic
