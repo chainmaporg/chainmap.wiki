@@ -4,6 +4,11 @@
 * What type of token
 * Where does the token come from
 * How to earn token
+  * var Diamond = new BigNumber(20);
+  * var Gold = new BigNumber(10);
+  * var Silver = new BigNumber(3);
+  * var Brozen = new  BigNumber(1);
+  * var blockLimit = new BigNumber(10);
 * How to buy token
 * How to sell token
 * How to use the token
